@@ -9,6 +9,7 @@ A collection of awesome projects using MuJoCo.
 * [Official MuJoCo](https://github.com/google-deepmind/mujoco): Official MuJoCo repository.
 * [Genesis](https://github.com/Genesis-Embodied-AI/Genesis): Taichi-based MuJoCo implementation with faster contact detection.
 * [Mujoco Warp](https://github.com/google-deepmind/mujoco_warp): Nvidia Warp-based MuJoCo implementation. (under construction)
+* [Elastra](https://github.com/WhymustIhaveaname/elastra): MuJoCo simulation of elastic surfaces such as mattresses and trampolines, for training robot policies. [arXiv](https://arxiv.org/abs/2611.15112)
 
 ## Control
 
@@ -22,6 +23,7 @@ A collection of awesome projects using MuJoCo.
 * [Whole-Body-MPPI](https://github.com/jrapudg/RTWholeBodyMPPI): Real-time whole-body control for legged robots using Model Predictive Path Integral control.
 * [Hydrax](https://github.com/vincekurtz/hydrax): Efficient sampling-based MPC implementation using MJX. Suitable for real-time control applications.
 * [DROP](https://github.com/Caltech-AMBER/drop): Advanced in-hand manipulation framework combining MuJoCo-MPC with sampling-based optimization for robust object manipulation.
+* [R4R](https://github.com/WhymustIhaveaname/R4R): Closed-form effective PD gains and joint inertia for a finite simulation timestep, so a simulated PD joint matches the real one. Tested in MuJoCo, MuJoCo Warp, and Isaac Sim. [arXiv](https://arxiv.org/abs/2607.24079)
 
 ## Learning
 
