@@ -33,7 +33,8 @@ A collection of awesome projects using MuJoCo.
 
 ## Teleoperation
 
-* [MujocoAR](https://github.com/omarrayyann/MujocoAR): use iOS device to control MuJoCo frames in real-time. 
+* [MujocoAR](https://github.com/omarrayyann/MujocoAR): use iOS device to control MuJoCo frames in real-time.
+* [unitree-sonic-quest3-teleop](https://github.com/guma-robots/unitree-sonic-quest3-teleop): Quest 3 VR whole-body humanoid teleoperation packet schema, calibration checks, safety envelope validation, and offline trace replay tools for Unitree G1/H2. 
 
 ## Tooling
 
