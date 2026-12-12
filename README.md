@@ -30,6 +30,7 @@ A collection of awesome projects using MuJoCo.
 * [DM-Control](https://github.com/deepmind/dm_control): CPU-based RL environment library by DeepMind.
 * [LocoMuJoCo](https://github.com/robfiras/loco-mujoco): imitation learning library for legged robots.
 * [so101-nexus](https://github.com/johnsutor/so101-nexus): Full-stack robot learning for the SO-101 arm (teleoperation, imitation learning, RL) in MuJoCo, with an optional NVIDIA Warp backend.
+* [panda-bc-closed-loop](https://github.com/chaizedong73-arch/panda-bc-closed-loop): Reproducible CPU-only low-dim behavioral cloning and deterministic MuJoCo 4.1 evaluation harness for Franka Panda (pick-and-place & planar push, action frequency alignment, delay compensation, and content-addressed dataset QC).
 
 ## Teleoperation
 
