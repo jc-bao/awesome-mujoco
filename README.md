@@ -30,6 +30,7 @@ A collection of awesome projects using MuJoCo.
 * [DM-Control](https://github.com/deepmind/dm_control): CPU-based RL environment library by DeepMind.
 * [LocoMuJoCo](https://github.com/robfiras/loco-mujoco): imitation learning library for legged robots.
 * [so101-nexus](https://github.com/johnsutor/so101-nexus): Full-stack robot learning for the SO-101 arm (teleoperation, imitation learning, RL) in MuJoCo, with an optional NVIDIA Warp backend.
+* [Modo](https://github.com/CLICKPCLICK/modo-sim): Push-T and Push-L tasks in MuJoCo with a Gymnasium API, datasets, a Diffusion Policy baseline, and a benchmark that checks whether learned world models rank policies like physics.
 
 ## Teleoperation
 
