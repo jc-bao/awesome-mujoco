@@ -44,35 +44,3 @@ A collection of awesome projects using MuJoCo.
 
 * [MuJoCo-Menagerie](https://github.com/google-deepmind/mujoco_menagerie): collection of MuJoCo models.
 * [Unitree-MuJoCo](https://github.com/unitreerobotics/unitree_mujoco): Official Unitree MuJoCo models.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
