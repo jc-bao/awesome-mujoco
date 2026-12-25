@@ -22,6 +22,7 @@ A collection of awesome projects using MuJoCo.
 * [Whole-Body-MPPI](https://github.com/jrapudg/RTWholeBodyMPPI): Real-time whole-body control for legged robots using Model Predictive Path Integral control.
 * [Hydrax](https://github.com/vincekurtz/hydrax): Efficient sampling-based MPC implementation using MJX. Suitable for real-time control applications.
 * [DROP](https://github.com/Caltech-AMBER/drop): Advanced in-hand manipulation framework combining MuJoCo-MPC with sampling-based optimization for robust object manipulation.
+* [itwalks](https://github.com/abdumutalipabay0/itwalks): Gait search for small legged robots with hobby servos, used by coding agents or from the command line. Tests each gait in 100 randomized worlds on the CPU and exports a 3D page and an Arduino, ESP32 or Pico program.
 
 ## Learning
 
