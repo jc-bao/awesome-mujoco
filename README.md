@@ -6,6 +6,7 @@ A collection of awesome projects using MuJoCo.
 
 ## Simulation
 
+* [BotsTest AI Lab](https://ai.botstest.com/): Zero-install browser MuJoCo 4.2.0 WASM simulation workbench featuring all 74 official MuJoCo Menagerie robots, 3-tier physics-verified tasks (Easy/Medium/Hard), and interactive closed-loop controllers.
 * [Official MuJoCo](https://github.com/google-deepmind/mujoco): Official MuJoCo repository.
 * [Genesis](https://github.com/Genesis-Embodied-AI/Genesis): Taichi-based MuJoCo implementation with faster contact detection.
 * [Mujoco Warp](https://github.com/google-deepmind/mujoco_warp): Nvidia Warp-based MuJoCo implementation. (under construction)
